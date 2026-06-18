@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Words Create Worlds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#F4EFE7;
+--paper:#FAF8F4;
+--text:#111111;
+--accent:#FF3B30;
+--gray:#6D6D6D;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Inter,sans-serif;
+background:var(--bg);
+color:var(--text);
+line-height:1.6;
+}
+nav{
+position:sticky;top:0;
+background:rgba(250,248,244,.95);
+backdrop-filter:blur(10px);
+display:flex;justify-content:space-between;
+padding:18px 8%;
+z-index:100;
+border-bottom:1px solid #ddd;
+}
+nav ul{display:flex;gap:20px;list-style:none;flex-wrap:wrap}
+nav a{text-decoration:none;color:#111;font-weight:600}
+.hero{
+min-height:90vh;
+display:grid;
+grid-template-columns:1.2fr 1fr;
+gap:40px;
+padding:80px 8%;
+align-items:center;
+}
+.hero h1{
+font-size:clamp(3rem,8vw,7rem);
+line-height:.9;
+font-weight:800;
+}
+.hero p{
+margin-top:20px;
+font-size:1.2rem;
+max-width:500px;
+}
+.hero-art{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+.box{
+height:180px;
+background:white;
+border-radius:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:700;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+.accent{background:var(--accent);color:white}
+section{padding:90px 8%}
+.section-title{
+font-size:3rem;
+margin-bottom:30px;
+font-weight:800;
+}
+.about p{
+max-width:850px;
+font-size:1.1rem;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.3s;
+}
+.card:hover{
+transform:translateY(-8px);
+}
+.card h3{margin-bottom:10px}
+.essay{
+background:#fff;
+}
+.essay .card h3{
+font-family:"Playfair Display",serif;
+}
+.copywriting{
+background:var(--accent);
+color:white;
+}
+.copywriting .card{
+background:rgba(255,255,255,.12);
+color:white;
+}
+.story-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+.story{
+background:white;
+padding:30px;
+border-left:6px solid var(--accent);
+border-radius:15px;
+}
+.writers{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+.writer{
+background:white;
+padding:20px;
+border-radius:20px;
+text-align:center;
+}
+.avatar{
+width:100px;
+height:100px;
+border-radius:50%;
+background:#ddd;
+margin:0 auto 15px;
+}
+footer{
+background:#111;
+color:white;
+padding:50px 8%;
+text-align:center;
+}
+@media(max-width:768px){
+.hero{
+grid-template-columns:1fr;
+}
+.hero-art{
+grid-template-columns:1fr 1fr;
+}
+.section-title{
+font-size:2.2rem;
+}
+nav{
+flex-direction:column;
+gap:10px;
+}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div><strong>WORDS CREATE WORLDS</strong></div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#articles">Articles</a></li>
+<li><a href="#essays">Essays</a></li>
+<li><a href="#copy">Copywriting</a></li>
+<li><a href="#stories">Short Stories</a></li>
+<li><a href="#writers">Writers</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div>
+<h1>WORDS<br>CREATE<br>WORLDS.</h1>
+<p>
+A digital exhibition of articles, essays, copywriting projects,
+and short stories created by students of Workshop Creative Writing II.
+</p>
+</div>
+
+<div class="hero-art">
+<div class="box accent">ARTICLE</div>
+<div class="box">ESSAY</div>
+<div class="box">COPYWRITING</div>
+<div class="box accent">SHORT STORY</div>
+</div>
+</section>
+
+<section id="about" class="about">
+<h2 class="section-title">About The Project</h2>
+<p>
+This website showcases a curated collection of creative works produced by
+students in Workshop Creative Writing II. Through articles, essays,
+copywriting campaigns, and short stories, this platform celebrates the power
+of language, imagination, and storytelling.
+</p>
+</section>
+
+<section id="articles">
+<h2 class="section-title">Articles</h2>
+<div class="grid">
+<div class="card">
+<h3>The Future of Artificial Intelligence</h3>
+<p>Exploring how AI shapes communication and creativity.</p>
+</div>
+<div class="card">
+<h3>Digital Literacy in Modern Society</h3>
+<p>Understanding responsible digital participation.</p>
+</div>
+<div class="card">
+<h3>Mental Health Awareness</h3>
+<p>Discussing challenges and opportunities for support.</p>
+</div>
+</div>
+</section>
+
+<section id="essays" class="essay">
+<h2 class="section-title">Essays</h2>
+<div class="grid">
+<div class="card">
+<h3>The Silence Between Us</h3>
+<p>A reflective essay on distance and human connection.</p>
+</div>
+<div class="card">
+<h3>Moments That Changed Me</h3>
+<p>Personal experiences that shape identity.</p>
+</div>
+<div class="card">
+<h3>The Meaning of Home</h3>
+<p>Exploring belonging, memory, and culture.</p>
+</div>
+</div>
+</section>
+
+<section id="copy" class="copywriting">
+<h2 class="section-title">Copywriting</h2>
+<div class="grid">
+<div class="card">
+<h3>Think. Create. Sell.</h3>
+<p>Advertising campaign concept.</p>
+</div>
+<div class="card">
+<h3>Your Future Starts Today</h3>
+<p>Educational promotion copy.</p>
+</div>
+<div class="card">
+<h3>Every Word Sells</h3>
+<p>Creative marketing communication project.</p>
+</div>
+</div>
+</section>
+
+<section id="stories">
+<h2 class="section-title">Short Stories</h2>
+<div class="story-grid">
+<div class="story">
+<h3>Lost in June</h3>
+<p>A journey through memory and longing.</p>
+</div>
+<div class="story">
+<h3>The Last Train</h3>
+<p>A chance encounter before midnight.</p>
+</div>
+<div class="story">
+<h3>Midnight Rain</h3>
+<p>A story of hope found in unexpected places.</p>
+</div>
+</div>
+</section>
+
+<section id="writers">
+<h2 class="section-title">Meet The Writers</h2>
+<div class="writers">
+<div class="writer"><div class="avatar"></div><h3>Student 1</h3><p>Creative Writer</p></div>
+<div class="writer"><div class="avatar"></div><h3>Student 2</h3><p>Creative Writer</p></div>
+<div class="writer"><div class="avatar"></div><h3>Student 3</h3><p>Creative Writer</p></div>
+<div class="writer"><div class="avatar"></div><h3>Student 4</h3><p>Creative Writer</p></div>
+</div>
+</section>
+
+<footer>
+<h3>Workshop Creative Writing II</h3>
+<p>Faculty of Language and Literature • 2026</p>
+</footer>
+
+</body>
+</html>
